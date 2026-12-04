@@ -64,7 +64,6 @@
   --pantry-2: #e0420a;
   --destiny-1: #3a2f6b;
   --destiny-2: #121628;
-  --lyrics-blue: #4a6cff;
   --cd-sky-1: #1a1e33;
   --cd-sky-2: #0b0d16;
   --cd-deep: #0d0f1a;
@@ -777,12 +776,12 @@ footer ul a:hover {
 }
 .lineup {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
 }
 @media (max-width: 1040px) {
   .lineup {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 640px) {
@@ -907,10 +906,6 @@ footer ul a:hover {
 }
 .i-signal {
   background: linear-gradient(145deg, var(--ink-hover), var(--ink));
-  color: var(--white);
-}
-.i-lyrics {
-  background: linear-gradient(145deg, var(--lyrics-blue), var(--accent));
   color: var(--white);
 }
 .i-groom {

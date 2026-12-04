@@ -6,7 +6,7 @@
 
   /* old homepage links: the products moved to products.html (where these hashes are real anchors), and the
      dashboards to dashboards.html */
-  if (home && /^#(strongpantry|celestial-destiny|signal|colortunelyrics|run-offline)$/.test(hash))
+  if (home && /^#(strongpantry|celestial-destiny|signal|run-offline)$/.test(hash))
     location.replace('products.html' + hash);
   if (home && /^#(dashboards|dash-title)$/.test(hash)) location.replace('dashboards.html');
 
